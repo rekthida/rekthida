@@ -1,4 +1,4 @@
-# 👋 Hello, I'm Thida Rek
+# 👋 Hello, I'm Rek Thida
 
 ### Computer Science Student | Aspiring Full-Stack Developer
 
@@ -63,16 +63,24 @@ I enjoy turning ideas into practical applications and continuously exploring new
 
 ## Contact
 
-<p align="left">
-  <a href="https://github.com/rekthida">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
+<p >
+  Email: 
+   <a href="mailto:thidarek44@gmail.com">
+   thidarek44@gmail.com
   </a>
-  <a href="https://www.linkedin.com/in/thida-rek-8248a7437/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+  <p>
+    GitHub: 
+    <a href="https://github.com/rekthida">
+    https://github.com/rekthida
   </a>
-  <a href="mailto:thidarek44@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" />
+  </p>
+  <p>
+    Linkedin:
+    <a href="https://www.linkedin.com/in/thida-rek-8248a7437">
+   https://www.linkedin.com/in/thida-rek-8248a7437
   </a>
+  </p>
+ 
 </p>
 
 ---

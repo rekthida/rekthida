@@ -14,39 +14,33 @@ I am a third-year Computer Science student at **Royal University of Phnom Penh (
 
 ### Programming Languages
 
-\<p>
+\<p align="left">
 &#x20; \<img src="[https://skillicons.dev/icons?i=java,php,python,js,dart](https://skillicons.dev/icons?i=java,php,python,js,dart)" />
 \</p>
 
-### 🎨 Frontend Development
+### Frontend Development
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,js,vue,react,tailwind,vite](https://skillicons.dev/icons?i=html,css,js,vue,react,tailwind,vite)" /> \</p>
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=html,css,js,vue,react,tailwind,vite](https://skillicons.dev/icons?i=html,css,js,vue,react,tailwind,vite)" /> \</p>
 
-### ⚙️ Backend Development
+### Backend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=laravel,spring,fastapi,flask](https://skillicons.dev/icons?i=laravel,spring,fastapi,flask)" />
-\</p>
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=laravel,spring,fastapi,flask](https://skillicons.dev/icons?i=laravel,spring,fastapi,flask)" /> \</p>
 
-### 🗄️ Database & Development Tools
+### Database & Development Tools
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,mysql,sqlite,firebase,docker,git,github,postman,vscode](https://skillicons.dev/icons?i=postgres,mysql,sqlite,firebase,docker,git,github,postman,vscode)" />
-\</p>
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=postgres,mysql,sqlite,firebase,docker,git,github,postman,vscode](https://skillicons.dev/icons?i=postgres,mysql,sqlite,firebase,docker,git,github,postman,vscode)" /> \</p>
 
-### 📱 Mobile Development
+### Mobile Development
 
-\<p>
+\<p align="left">
 &#x20; \<img src="[https://skillicons.dev/icons?i=flutter,dart,androidstudio](https://skillicons.dev/icons?i=flutter,dart,androidstudio)" />
 \</p>
 
 ---
 
-
-
 ---
 
-## 🚀 Areas of Interest
+## Areas of Interest
 
 - Full-Stack Web Application Development
 - Mobile Application Development
@@ -57,7 +51,7 @@ I am a third-year Computer Science student at **Royal University of Phnom Penh (
 
 ---
 
-## 📌 Featured Projects
+## Featured Projects
 
 I enjoy turning ideas into practical applications and continuously exploring new technologies through hands-on development.
 
@@ -67,23 +61,19 @@ I enjoy turning ideas into practical applications and continuously exploring new
 
 ---
 
-## Let's Connect
-
-I'm always happy to connect with fellow developers, exchange ideas, share knowledge, and explore opportunities to grow together.
+## Contact
 
 <p align="left">
   <a href="https://github.com/rekthida">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/in/thida-rek-8248a7437/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:thidarek44@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" />
   </a>
 </p>
 
 ---
-
-\<p align="center">   \<i>"Never stop learning. Never stop building. Every line of code is a step forward."\</i> \</p>
 

@@ -8,17 +8,6 @@ Welcome to my GitHub profile! I'm passionate about building software, exploring 
 
 I am a third-year Computer Science student at **Royal University of Phnom Penh (RUPP)** with a strong interest in Full-Stack Web Development and Mobile Application Development. I am continuously expanding my technical knowledge of **Java, Spring Boot, Laravel, and Flutter**, while exploring Software Engineering, Application Security, and Secure Development. I enjoy building practical projects, solving real-world problems through technology, and continuously improving my skills through learning, collaboration, and personal growth.
 
----
-
-## Featured Projects
-
-I enjoy turning ideas into practical applications and continuously exploring new technologies through hands-on development.
-
-- **Web Development:** Building responsive and user-friendly web applications.
-- **Mobile Development:** Developing cross-platform mobile applications using Flutter.
-- **Backend Development:** Designing and developing RESTful APIs and secure backend systems.
-
----
 
 ## Contact
 

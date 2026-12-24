@@ -13,8 +13,8 @@ I am a third-year Computer Science student at **Royal University of Phnom Penh (
 
 <p >
   Email: 
-   <a href="mailto:thidarek44@gmail.com">
-   thidarek44@gmail.com
+   <a href="mailto:thidaarek@gmail.com">
+   thidaarek@gmail.com
   </a>
   <p>
     GitHub: 

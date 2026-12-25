@@ -17,11 +17,11 @@ I am a third-year Computer Science student at **Royal University of Phnom Penh (
    thidaarek@gmail.com
   </a>
   <p>
-    GitHub: 
-    <a href="https://github.com/rekthida">
-    https://github.com/rekthida
+  Telegram:
+  <a href="https://t.me/@thidarek" target="_blank" rel="noopener noreferrer">
+    https://t.me/@thidarek
   </a>
-  </p>
+</p>
   <p>
     Linkedin:
     <a href="https://www.linkedin.com/in/thida-rek-8248a7437">
